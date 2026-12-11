@@ -46,7 +46,7 @@ export default function PrivacyPolicy() {
         <section className="space-y-3">
           <h2 className="text-xl font-bold font-serif text-primary-dark">4. Your Rights</h2>
           <p>
-            You have the right to request deletion or modification of your personal coordinates saved in our logs. To request database removal, please email <a href="mailto:contact@elisadecor.com" className="text-accent underline font-mono">contact@elisadecor.com</a> with your request, and our system administrator will purge your data record within 30 business days.
+            You have the right to request deletion or modification of your personal coordinates saved in our logs. To request database removal, please email <a href="mailto:contact@anshikaplywoods.in" className="text-accent underline font-mono">contact@anshikaplywoods.in</a> with your request, and our system administrator will purge your data record within 30 business days.
           </p>
         </section>
 

@@ -136,11 +136,11 @@ export default function EnquiryModal({ isOpen, onClose, products, initialProduct
           <div className="relative space-y-3 text-xs text-zinc-400">
             <div className="flex items-center gap-2">
               <Phone size={12} className="text-accent" />
-              <span className="font-mono">1800-555-0142</span>
+              <span className="font-mono">1800-555-014</span>
             </div>
             <div className="flex items-center gap-2">
               <Mail size={12} className="text-accent" />
-              <span className="font-mono">{settings?.email || 'enquiry@elisadecor.com'}</span>
+              <span className="font-mono">contact@anshikaplywoods.in</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin size={12} className="text-accent" />

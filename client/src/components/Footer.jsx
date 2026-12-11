@@ -129,18 +129,16 @@ export default function Footer({ settings, products }) {
             )}
             <li className="flex items-center gap-2.5">
               <Phone size={16} className="text-accent flex-shrink-0" />
-              <a href="tel:1800-555-0142" className="hover:text-white transition-colors font-mono">
-                1800-555-0142
+              <a href="tel:1800-555-014" className="hover:text-white transition-colors font-mono">
+                1800-555-014
               </a>
             </li>
-            {(settings?.email || settings?.emailSettings?.businessEnquiryEmail) && (
-              <li className="flex items-center gap-2.5">
-                <Mail size={16} className="text-accent flex-shrink-0" />
-                <a href={`mailto:${settings.email || settings.emailSettings.businessEnquiryEmail}`} className="hover:text-white transition-colors font-mono">
-                  {settings.email || settings.emailSettings.businessEnquiryEmail}
-                </a>
-              </li>
-            )}
+            <li className="flex items-center gap-2.5">
+              <Mail size={16} className="text-accent flex-shrink-0" />
+              <a href="mailto:contact@anshikaplywoods.in" className="hover:text-white transition-colors font-mono">
+                contact@anshikaplywoods.in
+              </a>
+            </li>
             {settings?.businessHours && (
               <li className="flex items-start gap-2.5 pt-1 border-t border-forest/40">
                 <Clock size={16} className="text-accent flex-shrink-0 mt-0.5" />

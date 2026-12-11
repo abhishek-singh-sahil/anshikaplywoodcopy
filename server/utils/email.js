@@ -173,7 +173,7 @@ export async function sendCustomerConfirmation(enquiry, settings) {
         <strong>Corporate Sales Team</strong><br />
         ${settings.brandName || 'Elisa Decor'}<br />
         ${settings.address || ''}<br />
-        Phone: ${settings.phone || ''}
+        Phone: 1800-555-014
       </p>
     </div>
   `;

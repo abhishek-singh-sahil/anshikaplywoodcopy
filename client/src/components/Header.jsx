@@ -170,7 +170,7 @@ export default function Header({ settings, products, openEnquiry }) {
               Enquire About Products <ArrowRight size={16} />
             </button>
             <p className="text-center text-xs text-zinc-500 font-medium">
-              Direct Line: <a href="tel:1800-555-0142" className="text-zinc-300 underline">1800-555-0142</a>
+              Direct Line: <a href="tel:1800-555-014" className="text-zinc-300 underline">1800-555-014</a>
             </p>
           </div>
         </div>

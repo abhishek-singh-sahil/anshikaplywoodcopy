@@ -63,7 +63,7 @@ export function getOrganizationSchema(settings) {
     logo: settings?.logo?.url || DEFAULT_OG_IMAGE,
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '1800-555-0142',
+      telephone: '1800-555-014',
       contactType: 'sales',
     },
     address: {
@@ -127,7 +127,7 @@ export function getLocalBusinessSchema(settings) {
     image: settings?.logo?.url || DEFAULT_OG_IMAGE,
     '@id': SITE_URL,
     url: SITE_URL,
-    telephone: '1800-555-0142',
+    telephone: '1800-555-014',
     address: {
       '@type': 'PostalAddress',
       streetAddress: settings?.address,

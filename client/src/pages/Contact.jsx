@@ -94,23 +94,21 @@ export default function Contact() {
                 <Phone className="text-accent h-5 w-5 flex-shrink-0 mt-0.5" />
                 <div>
                   <span className="block text-[10px] text-zinc-500 font-bold uppercase tracking-wider mb-0.5">Direct Line</span>
-                  <a href="tel:1800-555-0142" className="font-semibold text-primary-dark font-mono hover:text-accent transition-colors">
-                    1800-555-0142
+                  <a href="tel:1800-555-014" className="font-semibold text-primary-dark font-mono hover:text-accent transition-colors">
+                    1800-555-014
                   </a>
                 </div>
               </li>
 
-              {(settings?.email || settings?.emailSettings?.businessEnquiryEmail) && (
-                <li className="flex items-start gap-3">
-                  <Mail className="text-accent h-5 w-5 flex-shrink-0 mt-0.5" />
-                  <div>
-                    <span className="block text-[10px] text-zinc-500 font-bold uppercase tracking-wider mb-0.5">Sales Desk</span>
-                    <a href={`mailto:${settings.email || settings.emailSettings.businessEnquiryEmail}`} className="font-semibold text-primary-dark font-mono hover:text-accent transition-colors">
-                      {settings.email || settings.emailSettings.businessEnquiryEmail}
-                    </a>
-                  </div>
-                </li>
-              )}
+              <li className="flex items-start gap-3">
+                <Mail className="text-accent h-5 w-5 flex-shrink-0 mt-0.5" />
+                <div>
+                  <span className="block text-[10px] text-zinc-500 font-bold uppercase tracking-wider mb-0.5">Sales Desk</span>
+                  <a href="mailto:contact@anshikaplywoods.in" className="font-semibold text-primary-dark font-mono hover:text-accent transition-colors">
+                    contact@anshikaplywoods.in
+                  </a>
+                </div>
+              </li>
 
               {settings?.businessHours && (
                 <li className="flex items-start gap-3 pt-4 border-t border-sand/40">
