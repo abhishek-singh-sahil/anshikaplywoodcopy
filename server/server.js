@@ -36,7 +36,9 @@ app.use('/api', generalLimiter);
 const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:3000',
-  process.env.CLIENT_URL,
+  'https://www.anshikaplywoods.in',
+  'https://anshikaplywoods.in',
+  ...(process.env.CLIENT_URL ? process.env.CLIENT_URL.split(',').map((u) => u.trim()) : []),
 ].filter(Boolean);
 
 app.use(
